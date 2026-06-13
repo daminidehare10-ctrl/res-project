@@ -1,0 +1,744 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.d1{
+    width:100%;
+    height:500px;
+
+}
+.logo{
+    width:40px;
+    height:40px;
+    margin:4px;
+}
+.text{
+    color:beige;
+}
+.menu span{
+    display:block;
+    width:35px;
+    margin:6px;
+    height:5px;
+    border-radius: 10px;
+    color:white;
+}
+.menu:hover .v-nav{
+    display:inline-block;
+}
+.h-items{
+    display:none;
+}
+nav{
+    width:100%;
+    height:10%;
+    background-color:blue;
+    display:flex;
+    position:sticky;
+}
+.pic{
+    display:flex;
+
+}
+
+.h-nav{
+    display:flex;
+}
+.menu{
+    margin-top:10px;
+}
+
+.menu span{
+    
+    display:block;
+    width:30px;
+    height:4px;
+    background:white;
+    border-radius:10px;
+    margin:5px;
+    margin-left:50px;
+    
+
+}
+.v-items:hover{
+    background-color:rgb(3, 3, 36);
+    margin-top:10px;
+}
+
+.v-nav{
+    list-style:none;
+    position:absolute;
+    /* background:blue; */
+    top:49px;
+    left:280px;
+    display:none;
+}
+.menu:hover{
+    display:inline-block;
+}
+.v-items{
+    padding-right:15px;
+    padding-left:10px;
+    top:30px;
+    
+}
+a{
+    color:beige;
+    text-decoration:none;
+}
+
+.one{
+    background-image: url(assets/images/school\ home\ top-182772388-612x612.jpg);
+    width:100%;
+    height:200px;
+    opacity:0.7;
+}
+.a1,.b1{
+    color:beige;
+    text-align:center;
+    /* margin:10px; */
+}
+.btn-1:hover{
+    background-color:white;
+    color:black;
+
+}
+.btn-1{
+    margin-left:140px;
+    margin-top:30px;
+    padding:10px;
+    background-color:black;
+    color:white;
+    border:1px solid white;
+}
+.btn-2{
+    margin-left:125px;
+    margin-top:10px;
+    padding:10px;
+    background-color:yellow;
+    color:black;
+}
+
+.c1{
+    text-align:center;
+    margin-top:10px;
+    color:rgb(7, 7, 42);
+
+}
+.two{
+    border:1px solid rgb(125, 121, 121);
+}
+.two-1{
+    text-align:center;
+}
+
+.three{
+    border:1px solid rgb(125, 121, 121);
+}
+.three-one{
+
+    display:flex;
+    margin-top:10px;
+}
+
+.three-1{
+    width:60%;
+    order:1;
+}
+.e1{
+    text-align:center;
+    color:rgb(7, 7, 42);
+
+}
+.h1{
+    color:rgb(7, 7, 42);
+
+}
+.g1{
+    text-align:justify;
+    margin-left:10px;
+    margin-right:10px;
+}
+
+.three-2{
+    order:0;
+    width:40%;;
+    height:50%; 
+}
+
+.k1{
+    width:80%;
+    height:150px;
+    border-radius: 80%;;
+    margin-left:10px;
+}
+
+.btn-3{
+    margin-top:10px;
+    background-color:rgb(12, 12, 42);
+    color:white;
+    padding:5px;
+    margin-left:10px;
+}
+
+.i1{
+    margin-left:10px;
+    margin-right:10px;
+    
+}
+
+.j1{
+    margin-bottom: 10px;
+}
+
+.btn-2:hover{
+    background-color:yellowgreen;
+    color:black;
+}
+
+.three-3{
+    width:100%;
+    height:40%;
+}
+
+.h1,.i1,.j1{
+    text-align:center;
+    margin-top:10px;
+}
+
+
+
+i{
+    font-size:50px;
+    /* background-color:transparent; */
+    /* color:white; */
+    /* background-color:navy; */
+    padding:15px;
+    border-radius:50%;
+    margin:10px;
+    
+}
+
+.btn-3:hover{
+    background-color:white;
+    color:black;
+}
+
+.five{
+    border:1px solid rgb(125, 121, 121);
+
+    
+}
+.five-1{
+
+    display:flex;
+}
+
+.five-1-one{
+    width:60%;
+    height:100%;
+    text-align:left;
+    margin-left:10px;
+    margin-top:10px;
+
+}
+
+
+.btn-4{
+    
+    margin-top:10px;
+    background-color:rgb(12, 12, 42);
+    color:white;
+    padding:5px;
+    /* margin-left:10px; */
+}
+
+.btn-4:hover{
+    background-color:rgb(6, 6, 14);
+}
+.five-1-two{
+    width:40%;
+    height:100%;
+}
+.l1,.o1{
+    color:rgb(7, 7, 42);
+
+}
+.n1{
+    width:70%;
+    height:70%;
+}
+.five-2{
+    display:flex;
+}
+
+.five-2-one{
+    width:60%;
+    height:100%;
+    text-align:left;
+    margin-left:10px;
+    margin-top:10px;
+}
+
+.five-2-two{
+    width:40%;
+    height:100%;
+
+}
+
+
+.q1{
+    width:70%;
+    height:70%;
+}
+
+.six{
+    border:1px solid gray;
+    width:100%;
+    /* height:10%; */
+    
+
+}
+.facility{
+    text-align:center;
+    margin-top:10px;
+    color:rgb(7, 7, 42);
+}
+.r1{
+    text-align:center;
+    margin-top:10px;
+    color:rgb(7, 7, 42);
+}
+
+
+
+.six-one{
+    width:20%;
+    /* height:30%; */
+    margin:50px;
+    margin-top:30px;
+    /* display:flex; */
+}
+
+.six-3{
+    width:274px;
+}
+.six-2{
+    width:274px;
+    margin-top:20px;
+    margin-bottom:20px;
+    
+}
+
+
+.four{
+    width:100%;
+    height:100%;
+    border:1px solid gray;
+    /* display:flex; */
+}
+
+.four-1{
+    display:flex;
+}
+
+.four-2{
+    color:black;
+    display:flex;
+    justify-content:space-between;
+    
+}
+.lyb,.com,.playground,.sm-room,.bus{
+    width:15%;
+    height:80%;
+    margin:10px;
+}
+
+.bus-1{
+    margin-right:10px;
+}
+
+.lyb-1{
+    margin-left:10px;
+}
+
+.sm-room,.bus{
+    margin-top:5px;
+}
+
+.seven{
+    width:100%;
+    background-color:blue;
+    display:flex;
+
+}
+
+.seven-one{
+
+    margin:10px;
+    color:white;
+    font-size:small;
+}
+.btn-5{
+    width:200px;
+    height:50px;
+    margin:10px;
+    background-color:yellow;
+    padding:5px;
+    color:black;
+    margin-left:100px;
+}
+.btn-5:hover{
+    background-color:yellowgreen;
+    color:black;
+}
+
+.eight{
+    display:flex;
+}
+
+.eight-1{
+    margin-left:0px;
+}
+
+.eight-4{
+    width:50px;
+    height:50px;
+}
+
+i{
+    font-size:20px;
+    color:rgb(5, 5, 42);
+    
+}
+
+@media (min-width:768px){
+    /* .start{
+        width:100%;
+        height:50px;
+        position:sticky;
+    }
+         */
+
+    /* .menu{
+        display:none;
+    } */
+    .logo{
+        width:40px;
+        height:40px;
+    /* margin-top:20px; */
+    }
+    .text{
+        color:beige;
+
+    }
+
+    button:hover{
+        background-color: black;
+        color:white;
+    }
+
+
+
+    .h-nav{
+        justify-content:space-evenly;
+        gap:20px;
+        width:80%;
+        margin:2px;
+    }
+    .h-items{
+        display:none;
+    }
+    
+    .v-items{
+        margin-left:400px;
+        width:100px;
+    }
+    .v-nav{
+        width:50px;
+    }
+
+
+    .menu{
+        margin-right:20px;
+    }
+    .para{
+        white-space: nowrap;
+    }
+    a{
+        color:beige;
+        text-decoration:none;
+        margin-right:2px;
+    }
+
+    .btn-2{
+        justify-content:center;
+        margin-left:300px;
+    }
+    .btn-1{
+        margin-left:320px;
+    }
+    .two-1{
+        margin-right:150px;
+        margin-left:150px;
+        margin-bottom:20px;
+    }
+
+    .three{
+        display:flex;
+        margin-bottom:20px;
+        border-bottom:none;
+    }
+
+    .a1,.b1{
+        color:beige;
+        text-align:center;
+    }
+    .noe-1{
+        margin-left:50px;
+        display:block;
+    }
+
+    .four-1{
+        justify-content:space-evenly;
+    }
+
+    .four-2{
+        font-size:x-large;
+    }
+
+    .lyb-1{
+        margin-left:40px;
+        margin-bottom:20px;
+    }
+
+    .five-1-one{
+        margin-left:50px;
+        margin-right:200px;
+        margin-top:40px;
+
+    }
+    .n1{
+        margin-left:0px;
+    }
+    .q1{
+        margin-left:60px;
+    }
+    .o1{
+        margin-left:50px;
+        margin-top:10px;
+    }
+
+    .p1{
+        margin-left:50px;
+        margin-right:200px;
+        margin-top:20px;
+
+    }
+    .bus-1{
+        margin-right:40px;
+    }
+    .six-one{
+        /* width:20%; */
+        display:flex;
+        /* /* margin-left:0; */
+    } 
+
+    .six-1,.six-2,.six-3{
+        width:200px;
+        margin:10px;
+
+    }
+    .menu span{
+    display:block;
+    width:35px;
+    margin:6px;
+    height:5px;
+    border-radius: 10px;
+    color:white;
+    }
+    .menu:hover .v-nav{
+        display:inline-block;
+    }
+    .v-nav{
+    list-style:none;
+    position:absolute;
+    /* background:blue !important; */
+    top:49px;
+    left:280px;
+    display:none;
+}
+.v-items{
+    top:30px;
+    padding-right:10px;
+    padding-left:10px;
+    background:blue;
+}
+}
+
+
+@media (min-width:1024px){
+    .h-items:hover{
+    background-color:rgb(3, 3, 36);
+}
+
+.one{
+    background-image: url(assets/images/school\ home\ top-182772388-612x612.jpg);
+    width:100%;
+    height:40vh;
+    margin-top:0;
+    opacity:0.7;
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+}
+
+.a1,.b1{
+    color:rgb(9, 1, 1);
+    text-align:center;
+    opacity:1;
+    margin:10px;
+}
+
+
+.btn-1{
+    margin-left:700px;
+    margin-top:30px;
+    padding:10px;
+    justify-content:center;
+    /* margin:20px; */
+}
+.btn-2{
+    margin-left:685px;
+}
+
+button:hover{
+    background-color: black;
+    color:white;
+}
+.two-1{
+    margin-right:500px;
+    margin-left:500px;
+}
+
+.three-1{
+    order:0;
+}
+.three-2{
+    order:1;
+}
+.e1{
+    margin-left:0px;
+}
+.g1{
+    margin-right:50px;
+    margin-left:50px;
+}
+.btn-3{
+    margin-left:50px;
+}
+.k1{
+    margin-left:100px;
+    margin-right:80px;
+}
+.i1{
+    margin-left:300px;
+    margin-right:100px;
+    text-align:left;
+}
+.h1{
+    margin-left:33px;
+}
+
+.lyb,.com,.playground,.sm-room,.bus{
+    margin-top:10px;
+    width:100px;
+}
+.lyb-1{
+    
+    margin-left:130px;
+}
+.com-1{
+    margin-left:60px;
+    margin-right:10px;
+    
+}
+.playground-1{
+    margin-right:30px;
+    margin-left:90px;
+}
+.sm-class-1{
+    margin-right:50px;
+    margin-left:40px;
+}
+.bus-1{
+    margin-right:100px;
+}
+.four-1{
+    height:100px;
+}
+
+.four-2{
+    margin-left:50px;
+    margin-right:70px;
+}
+.five{
+    display:flex;
+    height:200px;
+    
+}
+.m1{
+    margin-right:100px;
+}
+.btn-4:hover{
+    background-color: white;
+    color:black;
+}
+.n1{
+    margin-right:50px;
+    margin-top:30px;
+}
+.o1{
+    margin-top:30px;
+}
+.p1{
+    margin-right:100px;
+}
+.q1{
+    margin-bottom:50px;
+}
+.five-1,.five-2{
+    width:50%;
+}
+.five-1{
+    margin-right:100px;
+    margin-bottom: 20px;
+}
+.five-2{
+    margin-right:100px;
+}
+
+
+.six-1,.six-2,.six-3{
+    width:200%;
+    height:200px;
+    margin:50px;
+    margin-left:100px;
+    
+}
+.h-items{
+    display:block;
+    margin-top:10px;
+
+}
+.menu{
+    display:none;
+}
+.eight{
+    justify-content:space-around;
+}
+
+
+}
