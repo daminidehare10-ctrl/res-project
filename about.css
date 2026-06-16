@@ -133,8 +133,9 @@ footer{
 }
 .footer-1{
     width:100%;
+    
     height:35%;
-
+    
 }
 .b1{
     margin:20px;
@@ -160,6 +161,8 @@ footer{
     text-align: center;
     margin-left:60px;
     margin-right:60px;
+    gap:20px;
+    border-bottom: 1px solid black;
 }
 .heading-1,.heading-2,.heading-3,.heading-4{
     color:navy;
@@ -168,6 +171,7 @@ footer{
 i{
     font-size:30px;
 }
+
 
 @media (min-width:768px){
     .start{
@@ -226,7 +230,7 @@ i{
     }
     .e1{
         text-align: left;
-        margin-right:300px;
+        margin-right:100px;
     }
     .child-2-2{
         justify-content: right;
@@ -238,8 +242,13 @@ i{
         background-position:center;
     }
     .f1{
-        margin-top:350px;
+        /* margin-top:350px; */
         margin-bottom:20px;
+        
+    }
+    .child-2{
+        display:flex;
+        
     }
     .footer-1{
         display:flex;
@@ -247,13 +256,19 @@ i{
         margin:10px;
         margin-left:10px;
         margin-right:10px;
+        
         /* margin-top:200px; */
     }
 
     .first,.second,.third,.fourth{
         margin:10px;
         margin-right:10px;
+        background-color: gray;
+        border: 1px solid black;
+        border-radius: 5px;
+        
     }
+   
     
 }
 
@@ -283,20 +298,83 @@ i{
     display:block !important;
 }
 
+
+
 .child-2{
     display:flex;
+    margin-top:20px;
+    background-color:white;
     height:50px;
 }
+.first,.second,.third{
+    border-right:1px solid black;
+    padding:10px;
+}
+.b1{
+    border-bottom:5px solid yellow ;
+    width:200px;
+}
+
+
+
 
 .child-2-1{
-    margin:100px;
+    margin:10px;
+    margin-right:180px;
+    margin-left:180px;
+    margin-bottom: 20px;;
+}
+.child-2-2{
+    margin:20px;
+    width:100px;
+    margin-right:300px;
+    border-radius: 5px;
+}
+.f1{
+    background-color:grey;
+    border:1px solid black;
+    border-bottom:none;
+    margin-bottom: 1px;;
+    margin-right:100px;
+    margin-left:100px;
+    gap:2px;
+    
+}
+.footer-one{
+    gap:2px;
+}
+body{
+
+    overflow-x:hidden;
+}
+.footer-1{
+    background-color:gray;
+    margin:10px;
+    width:auto;
+    gap:2px;
+    margin-right:100px;
+    margin-left:100px;
+    overflow-x:hidden;
+    /* height:200px; */
+    border:1px solid black;
+    border-top:none;
 }
 .para-1,.para-2,.para-3,.para-4{
     margin-left:50px;
     margin-right:50px;
 }
-.a1{
-    background-size:cover;
+
+nav{
+    width:100%;
+    height:33%;
+}
+section{
+    width:100%;
+    height:33%;
+}
+footer{
+    width:100%;
+    height:33%;
 }
 
 }
