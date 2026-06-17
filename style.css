@@ -87,6 +87,7 @@ nav{
     padding-right:15px;
     padding-left:10px;
     top:30px;
+    background-color: blue;
     
 }
 a{
@@ -98,12 +99,16 @@ a{
     background-image: url(assets/images/school\ home\ top-182772388-612x612.jpg);
     width:100%;
     height:200px;
+    margin-top:50px;
     /* opacity:0.7; */
 }
 .a1,.b1{
     color:beige;
     text-align:center;
-    /* margin:10px; */
+    
+}
+.a1{
+    margin-top:20px;
 }
 .btn-1:hover{
     background-color:white;
@@ -608,7 +613,7 @@ i{
     background-image: url(assets/images/school\ home\ top-182772388-612x612.jpg);
     width:100%;
     height:40vh;
-    margin-top:0;
+    margin-top:50px;
     /* opacity:0.7; */
     background-repeat:no-repeat;
     background-size:cover;
@@ -766,9 +771,7 @@ button:hover{
     margin-bottom:50px; */
     margin-top:25px;
 }
-.icon-1,.icon-2,.icon-3{
-    /* margin-top:100px; */
-}
+
 .eight-one,.eight-two,.eight-three{
     display:flex;
 }
