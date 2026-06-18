@@ -188,7 +188,7 @@ a{
     margin-right:80px;
 }
 .btn-2{
-    margin-left:120px;
+    margin-left:145px;
     background-color: rgb(5, 5, 53);
     color:white;
     padding:10px;
@@ -201,13 +201,19 @@ a{
 }
 .footer-two{
     text-align: center;
+    display:flex;
+    justify-content:space-between;
+    overflow:hidden;
+    
+    
 }
 
+
+
 .footer-1,.footer-2,.footer-3,.footer-4{
-    border:1px solid grey;
-    margin-left:200px;
-    margin-right:200px;
-    margin:20px;
+    
+    
+    margin:10px;
     
     
 }
@@ -318,6 +324,29 @@ a{
         margin-left:150px;
         margin-right:150px;
     }
+    .footer-one{
+        display:flex;
+        background-color:rgb(218, 242, 252);
+        margin-top:20px;
+    }
+    .footer-b{
+        margin-top:50px;
+        text-align:left;
+        
+    }
+    .footer-1,.footer-2,.footer-3,.footer-4{
+        
+        margin:20px;
+        padding:20px;
+        margin-right:10px;
+        margin-left:10px;
+        border-right:1px solod black;
+
+    }
+    .footer-two{
+        display:flex;
+        justify-content: space-evenly;
+    }
 
 }
 
@@ -380,6 +409,23 @@ a{
     .para-3{
         margin-left:500px;
         margin-right:500px;
+    }
+    .image{
+        width:80%;
+        height:80%;
+        border-radius: 5px;
+        
+    }
+    .footer-one{
+        height:100%;
+    }
+    .footer-b{
+        text-align:left;
+        margin-left:100px;
+        margin-right:100px;
+    }
+    .para-10{
+        margin-left:5px;
     }
 
     
